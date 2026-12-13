@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kickolegaza-lab/mcp-cursor-demo-server",
+  "title": "MCP Cursor Demo Server",
+  "description": "Demo MCP server with signed, filter-bound pagination cursors that reject stale replays.",
+  "version": "1.0.3",
+  "websiteUrl": "https://www.npmjs.com/package/mcp-cursor-demo-server",
+  "repository": {
+    "url": "https://github.com/kickolegaza-lab/mcp-cursor-demo-server",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-cursor-demo-server",
+      "version": "1.0.3",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CURSOR_SECRET",
+          "description": "Secret used to sign pagination cursors. Use a long random string.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
