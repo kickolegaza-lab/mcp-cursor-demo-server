@@ -11,6 +11,8 @@ Same response shape, different rows, no error. The model summarises it and the a
 
 This server returns `invalid_cursor` instead.
 
+**Want the production version?** Scoped auth, per-token rate limiting, stdio + Streamable HTTP transport and a full test suite are in the starter kit: **https://legaza.gumroad.com/l/mcp-kit — 19 EUR, one payment.**
+
 ## Run
 
 ```bash
@@ -60,7 +62,7 @@ cursor  = base64url(payload) + "." + hmacSha256(payload, secret)
 
 This is the demo: two tools, in-memory data, stdio only.
 
-The production starter kit adds scoped bearer auth, per-token rate limiting, stdio **and** Streamable HTTP transport, a read-only tool guard, structured logs, and the full test suite: **https://legaza.gumroad.com/l/mcp-kit** (79 EUR, one payment).
+The production starter kit adds scoped bearer auth, per-token rate limiting, stdio **and** Streamable HTTP transport, a read-only tool guard, structured logs, and the full test suite: **https://legaza.gumroad.com/l/mcp-kit** (19 EUR, one payment).
 
 If you only want the cursor logic, the standalone library is `mcp-cursor-guard` (MIT).
 
