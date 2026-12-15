@@ -1,5 +1,7 @@
 # mcp-cursor-demo-server
 
+[![kickolegaza-lab/mcp-cursor-demo-server MCP server](https://glama.ai/mcp/servers/kickolegaza-lab/mcp-cursor-demo-server/badges/score.svg)](https://glama.ai/mcp/servers/kickolegaza-lab/mcp-cursor-demo-server)
+
 A runnable MCP server that demonstrates one specific bug: **offset pagination silently returns the wrong page when an agent replays a cursor against different filters.**
 
 ```
@@ -14,6 +16,10 @@ This server returns `invalid_cursor` instead.
 **Want the production version?** Scoped auth, per-token rate limiting, stdio + Streamable HTTP transport and a full test suite are in the starter kit: **https://legaza.gumroad.com/l/mcp-kit — 19 EUR, one payment.**
 
 Source and issues: **https://github.com/kickolegaza-lab/mcp-cursor-demo-server** (MIT). The cursor logic itself is the standalone library **mcp-cursor-guard**.
+
+## Try it without installing
+
+Browse the tools and the quality score on [Glama](https://glama.ai/mcp/servers/kickolegaza-lab/mcp-cursor-demo-server), or open it in [MCP Inspector](https://glama.ai/mcp/inspector) before you install anything.
 
 ## Run
 
