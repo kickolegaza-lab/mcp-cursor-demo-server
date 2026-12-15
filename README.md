@@ -13,6 +13,8 @@ This server returns `invalid_cursor` instead.
 
 **Want the production version?** Scoped auth, per-token rate limiting, stdio + Streamable HTTP transport and a full test suite are in the starter kit: **https://legaza.gumroad.com/l/mcp-kit — 19 EUR, one payment.**
 
+Source and issues: **https://github.com/kickolegaza-lab/mcp-cursor-demo-server** (MIT). The cursor logic itself is the standalone library **mcp-cursor-guard**.
+
 ## Run
 
 ```bash

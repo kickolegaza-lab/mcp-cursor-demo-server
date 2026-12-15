@@ -1,12 +1,20 @@
 {
   "name": "mcp-cursor-demo-server",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "mcpName": "io.github.kickolegaza-lab/mcp-cursor-demo-server",
   "description": "Runnable MCP server demo: signed, filter-bound pagination cursors. Shows why an offset cursor silently returns the wrong page when an agent changes filters.",
   "type": "module",
   "license": "MIT",
   "engines": {
     "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kickolegaza-lab/mcp-cursor-demo-server.git"
+  },
+  "homepage": "https://github.com/kickolegaza-lab/mcp-cursor-demo-server#readme",
+  "bugs": {
+    "url": "https://github.com/kickolegaza-lab/mcp-cursor-demo-server/issues"
   },
   "bin": {
     "mcp-cursor-demo-server": "./src/index.js",
